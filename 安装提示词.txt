@@ -1,0 +1,20 @@
+【把下面整段复制，粘贴到 Kiro 对话框发给它（Windows / Mac 通用）】
+
+我把一个「Kiro插件安装包」文件夹放到了当前工作区。请先判断我这台电脑是 Windows 还是 macOS，然后打开并阅读对应的安装说明：
+- Windows 系统 → 读《给Kiro的安装说明_Windows.md》
+- macOS 系统 → 读《给Kiro的安装说明_Mac.md》
+
+按里面的步骤，帮我安装配置好这 3 个能力：
+
+1. markitdown（读 PPT/PDF/Word/Excel 的 MCP 插件）
+2. netease-email（读网易企业邮箱的 MCP 插件）
+3. dws 钉钉（CLI 工具 + Kiro 技能）
+
+要求：
+- 命令按我的系统来（Windows 用 PowerShell、分隔用分号不要用 &&；macOS 用 zsh、Python 用 python3/pip3）。
+- 写 mcp.json 时如果已有内容要合并，不要覆盖；command 尽量用可执行文件的绝对路径（Windows 用 where、macOS 用 which 查），避免 Kiro 读不到 PATH。
+- netease-email 的邮箱地址和密码要问我本人来填，先别用任何示例值——需要时直接问我。
+- dws 的技能文件夹就在安装包里的 dws钉钉技能，按说明拷到我的用户目录 .kiro/skills/dws；CLI 用说明里的官方脚本装（GitHub 不通就用镜像），装完提示我执行 dws auth login 扫码。
+- 每装一个就验证一下能不能用，哪一步缺依赖就告诉我怎么补。
+
+装完后给我一个清单，告诉我三个能力分别是否可用。

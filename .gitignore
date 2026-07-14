@@ -1,0 +1,12 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# 本地生成的邮箱/密钥配置，切勿提交
+mcp.json
+*.local
+.env
